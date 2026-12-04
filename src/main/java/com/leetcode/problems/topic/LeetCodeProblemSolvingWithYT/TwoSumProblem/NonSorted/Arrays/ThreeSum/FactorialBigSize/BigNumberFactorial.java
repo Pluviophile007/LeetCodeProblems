@@ -1,4 +1,4 @@
-package com.leetcode.problems.topic.LeetCodeProblemSolvingWithYT.TwoSumProblem.NonSorted.FactorialBigSize;
+package com.leetcode.problems.topic.LeetCodeProblemSolvingWithYT.TwoSumProblem.NonSorted.Arrays.ThreeSum.FactorialBigSize;
 
 import java.util.Arrays;
 

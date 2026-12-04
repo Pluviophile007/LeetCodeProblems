@@ -1,4 +1,4 @@
-package com.leetcode.problems.topic.LeetCodeProblemSolvingWithYT.TwoSumProblem.NonSorted.L42.TrappingRainWater;
+package com.leetcode.problems.topic.LeetCodeProblemSolvingWithYT.TwoSumProblem.NonSorted.Arrays.ThreeSum.TrappingRainWater;
 
 import static java.lang.Math.min;
 

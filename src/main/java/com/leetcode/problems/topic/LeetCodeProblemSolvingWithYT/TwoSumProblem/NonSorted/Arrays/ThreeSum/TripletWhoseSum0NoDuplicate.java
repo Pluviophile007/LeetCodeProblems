@@ -1,4 +1,4 @@
-package com.leetcode.problems.topic.LeetCodeProblemSolvingWithYT.TwoSumProblem.NonSorted.ThreeSum;
+package com.leetcode.problems.topic.LeetCodeProblemSolvingWithYT.TwoSumProblem.NonSorted.Arrays.ThreeSum;
 
 import java.util.ArrayList;
 import java.util.Arrays;

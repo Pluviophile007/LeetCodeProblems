@@ -1,4 +1,4 @@
-package com.leetcode.problems.topic.LeetCodeProblemSolvingWithYT.TwoSumProblem.NonSorted.TwoSum;
+package com.leetcode.problems.topic.LeetCodeProblemSolvingWithYT.TwoSumProblem.NonSorted.Arrays.ThreeSum.TwoSum;
 
 public class SortedArrayNumNoDuplicate {
     public static void main(String[] args) {
